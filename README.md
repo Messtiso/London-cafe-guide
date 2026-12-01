@@ -2,6 +2,12 @@
 
 A simple website created as part of a university web development module, showcasing two unique cafés in London. The project focuses on semantic HTML, responsive design, and clean presentation of information.
 
+## 🌐 Live Demo
+
+[View Website](https://messtiso.github.io/London-cafe-guide/cafes.html)
+
+---
+
 ## 📖 Overview
 
 The website highlights:
@@ -78,6 +84,6 @@ Birkbeck, University of London
 
 ---
 
-## 🔗 Repository
+## 📄 Licence
 
-Feel free to explore the code and provide feedback.
+[MIT](LICENSE)
